@@ -1,0 +1,98 @@
+.image{
+  position: relative;
+ left: 990px;
+ top: 240px;
+ background-color:
+}
+ 
+#GG{
+    border-radius: 200px;
+    width: 300px;
+    height: 300px;
+     border-style: outset;
+     box-shadow: 9px 9px 9px 9px;
+}
+
+.imag{
+    position: relative;
+    left: 500px;
+    top: 450px; 
+}
+#SSS{
+    border-radius: 200px;
+      width: 300px;
+      border-style: outset;
+      box-shadow: 2px 2px 9px 9px;
+}
+.mg{
+position: relative;
+left: 450px;
+top:500px;
+}
+#SSt{ border-radius: 200px;
+    width:310px ;
+     border-style: outset;
+      box-shadow: 2px 2px 9px 9px;
+}
+
+
+ul{
+    display: flex;
+
+}
+ul li{
+    list-style: none;
+    font-size: 68px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    transition: 1s;
+}
+ul li:hover{ scale: 2;}
+ul li:hover{border: 40px; padding: 7px; border-color: gold;
+
+}
+#a{ font-size:300px ; color: darkorange;}
+#b{color: blue;}
+#c{color: red;}
+#d{color: darkmagenta;}
+#e{color: green;}
+#f{color: cyan;}
+#g{color: crimson;}
+#h{color: beige;}
+#i{color: saddlebrown;}
+
+#a:hover{ font-size:300px ; color: saddlebrown;}
+#b:hover{color: beige;}
+#d:hover{color: crimson;}
+#e:hover{color: cyan;}
+#f:hover{color: green;}
+#g:hover{color: darkmagenta;}
+#h:hover{color: red;}
+#i:hover{color: darkorange;}
+#c:hover{color: blue;}
+
+
+
+
+body{background: linear-gradient(#181216 ,#360927, rgb(8, 8, 65));}
+
+p{
+    font-size: 45px; font-style: italic;color: white;
+}
+.ty{ color: chartreuse;}
+P:hover{color: darkmagenta;padding: 2PX;}
+.ty:hover{color: darkmagenta;padding: 2PX;}
+
+#tttt{
+    width: 100px;
+    position: fixed;
+    right:10px ;
+    bottom:10px ;
+    padding: 12px;
+   z-index: 10;
+}
+#RR{
+  position: fixed;
+
+
+}
+.ig{background-color: aliceblue;}
